@@ -1,6 +1,17 @@
-# Grand Line — Mes rendez-vous V2
+# RDV — Grand Line V2.2 pour GitHub Pages
 
 Un agenda personnel statique, en français, inspiré de la V1. Deux vues : liste de rendez-vous et fiche détaillée. Aucun compte, serveur, abonnement, installation de dépendances ou clé d’API nécessaire.
+
+## Nouveautés V2.2 : compte à rebours et filtres précis
+
+- Horloge Europe/Paris en direct, avec les secondes, même si le téléphone ou le PC est dans un autre fuseau.
+- Compte à rebours global jusqu'au prochain rendez-vous dont l'heure de début est connue. S'il n'y en a pas mais qu'un RDV est en cours avec une heure de fin, le compteur indique sa fin.
+- Compte à rebours individuel dans l'agenda et sur la fiche détaillée : début à venir ou fin d'un rendez-vous en cours. Les états se mettent à jour automatiquement.
+- Filtres combinables : aujourd'hui, demain, 7 prochains jours, dates personnalisées, état (à venir, en cours, passé ou sans horaire), heures de début et recherche. Tri par priorité ou date/heure.
+- Le bouton **Autour de maintenant** prend l'heure actuelle de Paris, arrondie à l'heure inférieure, puis sélectionne aujourd'hui de 1 heure avant à 2 heures après (bornes limitées à 00h00–23h59). Par exemple à **15h19**, il applique **14h00–17h00**. La plage choisie reste fixe tant que tu ne modifies pas les heures ou ne recliques pas sur le bouton.
+- Pour régler une plage manuellement, choisis **Aujourd'hui** dans Période, **Tous les états** si tu veux aussi voir les RDV déjà passés, renseigne **14:00** et **17:00**. Par défaut, les heures de début sont comparées avec bornes incluses. Coche **Inclure aussi les rendez-vous qui chevauchent la plage** pour inclure par exemple un RDV 13h30–14h15. Un RDV sans heure n'est pas inclus dans une recherche par heure.
+- Un RDV sans heure de fin dont le début est atteint est marqué **Début passé**, sans supposer qu'il est terminé. Son compte à rebours s'arrête au début. Les horloges utilisent l'heure de Paris et les décalages été/hiver.
+- **Réinitialiser** efface seulement les filtres (pas les rendez-vous). La sauvegarde JSON reste au format version 2 : tes anciens fichiers et tes données locales sont compatibles.
 
 ## Ouvrir sur ton PC
 
@@ -62,3 +73,7 @@ Pour tes rendez-vous privés ou médicaux, utilise uniquement le stockage local 
 - `rdv-data.js` : liste publiée
 - `assets/jobteaser-studapart.webp` : image fournie
 - `.nojekyll` : compatibilité GitHub Pages
+
+### Mise à jour du dépôt rdv
+
+Copie le contenu de cette archive à la racine du dépôt **https://github.com/boucherba/rdv** et fais un commit vers main. Conserve ton fichier `rdv-data.js` si tu l'as personnalisé depuis l'export. Tes rendez-vous dans le stockage local du navigateur sont préservés.
