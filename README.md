@@ -1,6 +1,12 @@
-# RDV — Grand Line V2.2 pour GitHub Pages
+# RDV — Grand Line V2.3 pour GitHub Pages
 
 Un agenda personnel statique, en français, inspiré de la V1. Deux vues : liste de rendez-vous et fiche détaillée. Aucun compte, serveur, abonnement, installation de dépendances ou clé d’API nécessaire.
+
+## Nouveauté V2.3 : lien de l’image
+
+Dans le formulaire, le champ **Lien de l’image (facultatif)** remplace l’envoi d’un fichier. Colle une adresse HTTPS qui affiche directement une image (par exemple `https://exemple.fr/image.jpg`). Tu peux ouvrir cette image depuis la fiche, et si le serveur empêche l’affichage direct, le bouton **Ouvrir le lien de l’image** reste disponible.
+
+Le lien est enregistré dans la sauvegarde JSON version 2 : il fonctionne indifféremment sur PC et Android lorsque l’image est accessible en ligne. L’image distante n’est pas téléchargée dans la sauvegarde ; Internet est nécessaire. Un lien protégé, temporaire ou expiré peut ne plus fonctionner. Les anciennes images intégrées sont conservées et restent lisibles ; tu peux les retirer ou les remplacer par un lien HTTPS.
 
 ## Nouveautés V2.2 : compte à rebours et filtres précis
 
@@ -36,7 +42,7 @@ Tous les chemins de ressources sont relatifs pour fonctionner également dans un
 
 ## Modifier depuis le PC et republier
 
-- **Gérer les données → Exporter JSON** : sauvegarde privée et portable. Conserve régulièrement ce fichier ; il contient les rendez-vous et les images que tu joins. L’image de départ reste dans le dossier `assets/` fourni.
+- **Gérer les données → Exporter JSON** : sauvegarde privée et portable. Conserve régulièrement ce fichier ; il contient les rendez-vous, les nouveaux liens d’images et les anciennes images intégrées. L’image de départ reste dans le dossier `assets/` fourni.
 - **Importer JSON** : restaure une sauvegarde, après confirmation du remplacement de la liste.
 - **Exporter pour GitHub** : télécharge `rdv-data.js` contenant ta liste. Remplace ce fichier dans ton dépôt, à la racine, et fais un commit pour mettre à jour le site.
 - **Réinitialiser** : supprime les modifications du navigateur pour revoir les données de départ du site. Fais une sauvegarde JSON si nécessaire avant de réinitialiser.
